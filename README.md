@@ -1,7 +1,7 @@
-# ProseSift
+# Fix AI Writing Slop
 
 [![MIT License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
-[![Checks](https://github.com/hussi9/prosesift/actions/workflows/checks.yml/badge.svg)](https://github.com/hussi9/prosesift/actions/workflows/checks.yml)
+[![Checks](https://github.com/hussi9/fix-ai-writing-slop/actions/workflows/checks.yml/badge.svg)](https://github.com/hussi9/fix-ai-writing-slop/actions/workflows/checks.yml)
 
 A writing and editing skill for AI agents that helps preserve the author’s voice and improve prose. Make prose clearer, keep the author's voice, and use explainable language measurements to find passages that deserve attention.
 
@@ -20,16 +20,16 @@ Clone the repository into your agent's skills directory. Keep the full folder so
 For Codex and skills-compatible agents:
 
 ```sh
-git clone https://github.com/hussi9/prosesift.git ~/.agents/skills/prosesift
+git clone https://github.com/hussi9/fix-ai-writing-slop.git ~/.agents/skills/fix-ai-writing-slop
 ```
 
 For Claude Code:
 
 ```sh
-git clone https://github.com/hussi9/prosesift.git ~/.claude/skills/prosesift
+git clone https://github.com/hussi9/fix-ai-writing-slop.git ~/.claude/skills/fix-ai-writing-slop
 ```
 
-Ask your assistant to use **prosesift** on a draft. For example, “Audit this article, preserve my voice, and show the repeated passages before editing.”
+Ask your assistant to use **fix-ai-writing-slop** on a draft. For example, “Audit this article, preserve my voice, and show the repeated passages before editing.”
 
 ## Run the local tools
 
