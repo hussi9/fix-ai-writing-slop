@@ -19,5 +19,7 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
       - run: python -B -m unittest discover -s scripts -v
+      - run: python -B -m unittest discover -s app -v
+      - run: node --check app/static/app.js
       - run: python -B scripts/style_profile.py --json examples/before.md examples/after.md
       - run: python -B scripts/prose_check.py --style examples/before.md examples/after.md

@@ -38,7 +38,7 @@ STYLE_PATTERNS = tuple((kind, re.compile(pattern, re.IGNORECASE)) for kind, patt
 WORD = re.compile(r"[A-Za-z]+(?:['’][A-Za-z]+)?|\d+(?:\.\d+)?")
 SENTENCE_END = re.compile(r"[.!?]+(?=\s|$)|\n\s*\n")
 FORMULAIC_OPENING = re.compile(
-    r"^(?:(?:this|that|it) (?:\w+ )?(?:allows?|enables?|helps?|ensures?|provides?|makes?|means?)\b|"
+    r"^(?:(?:this|that|it) (?:\w+ )?(?:allow(?:s|ed)?|enabl(?:e|es|ed)|help(?:s|ed)?|ensur(?:e|es|ed)|provid(?:e|es|ed)|makes?|made|means?|meant)\b|"
     r"(?:in addition|as a result|more importantly|in other words|at the same time)\b)",
     re.I,
 )

@@ -67,6 +67,12 @@ class ProseCheckTests(unittest.TestCase):
             (item.kind, item.line, item.column) for item in findings
         ])
 
+    def test_repeated_past_tense_formulaic_openings(self):
+        text = "This allowed us to gain valuable insights. This allowed us to make informed decisions."
+        self.assertIn(("style: repeated sentence opening", 1, 44), [
+            (item.kind, item.line, item.column) for item in style_audit(text)
+        ])
+
     def test_repeated_phrase_across_paragraphs(self):
         text = "Here's the detail most buyers overlook.\n\nRead the detail most buyers overlook."
         findings = [item for item in style_audit(text) if item.kind == "style: repeated phrase"]
