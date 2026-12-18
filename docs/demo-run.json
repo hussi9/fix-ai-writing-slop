@@ -1,0 +1,26 @@
+{
+  "prompt": "Use the fix-ai-writing-slop skill in SKILL.md on examples/social-before.md, a fictional LinkedIn post. Read the skill, run the prose and vocabulary checks on the original, edit the draft into examples/social-after.md while preserving its voice and factual details, then run both checks on the final draft. Work only in this directory. Report the concrete edits and before/after measured candidate counts. Keep the answer brief.",
+  "commands": [
+    {
+      "command": "cat SKILL.md && cat examples/social-before.md && ls scripts",
+      "output": "[Public skill and example read; full content omitted.]",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 -B scripts/prose_check.py --style examples/social-before.md",
+      "output": "Checked 1 file(s): 0 blocking artifact(s), 0 contextual review item(s).\nEnglish style: 0 advisory candidate(s).\n",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 -B scripts/style_profile.py examples/social-before.md",
+      "output": "379 exact style forms from Kobak et al. (2025), grouped as rare (291), selected common (10), and other (78). Rates describe the input's lexical profile. They do not determine authorship or writing quality.\n\nexamples/social-before.md (77 prose words)\n  rare: 0 occurrences, 0 distinct, 0.00/1,000 words\n  common: 1 occurrences, 1 distinct, 12.99/1,000 words\n    insights: 1 (12.99/1,000)\n  other: 4 occurrences, 3 distinct, 51.95/1,000 words\n    this: 2 (25.97/1,000)\n    into: 1 (12.99/1,000)\n    valuable: 1 (12.99/1,000)\n  Approximate sentence length: fewer than ten complete sentences\n",
+      "exit_code": 0
+    },
+    {
+      "command": "cat > examples/social-after.md <<'EOF'\nI nearly killed our onboarding redesign last Friday.\n\nActivation had stalled at 37%.\n\nI watched five session recordings. Four people got stuck on the first setup screen. We cut the form from eight fields to three. Activation rose to 52% over the next seven days.\n\nMy takeaway: stop polishing the welcome screen until a real person can finish setup.\nEOF\npython3 -B scripts/prose_check.py --style examples/social-after.md\npython3 -B scripts/style_profile.py examples/social-after.md",
+      "output": "Checked 1 file(s): 0 blocking artifact(s), 0 contextual review item(s).\nEnglish style: 0 advisory candidate(s).\n379 exact style forms from Kobak et al. (2025), grouped as rare (291), selected common (10), and other (78). Rates describe the input's lexical profile. They do not determine authorship or writing quality.\n\nexamples/social-after.md (57 prose words)\n  rare: 0 occurrences, 0 distinct, 0.00/1,000 words\n  common: 0 occurrences, 0 distinct, 0.00/1,000 words\n  other: 0 occurrences, 0 distinct, 0.00/1,000 words\n  Approximate sentence length: fewer than ten complete sentences\n",
+      "exit_code": 0
+    }
+  ],
+  "final_report": "Edited social-after.md, removing two generic, repetitive sentences while retaining the hook, takeaway, and factual details.\n\n- Prose checker: 0 → 0 advisory candidates; no text artifacts.\n- Vocabulary profile: 5 → 0 occurrences across its measured categories."
+}

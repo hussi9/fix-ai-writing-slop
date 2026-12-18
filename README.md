@@ -3,9 +3,29 @@
 [![MIT License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![Checks](https://github.com/hussi9/fix-ai-writing-slop/actions/workflows/checks.yml/badge.svg)](https://github.com/hussi9/fix-ai-writing-slop/actions/workflows/checks.yml)
 
-A writing and editing skill for AI agents that helps preserve the author’s voice and improve prose. Make prose clearer, keep the author's voice, and use explainable language measurements to find passages that deserve attention.
+An open-source editing skill for AI agents. Find repetitive and generic prose, preserve the author’s voice, and make articles, social posts, emails and documentation clearer.
 
-The skill combines a compact editorial workflow with two local Python tools.
+![Animated replay of Codex reading the skill, auditing a fictional LinkedIn post, removing two repetitive sentences, and rechecking the result](docs/demo.gif)
+
+The replay uses an actual Codex run, condensed for viewing. It shows a 77-word post edited to 57 words while preserving its hook, numbers and takeaway. [Static preview](docs/demo-preview.png) · [Original](examples/social-before.md) · [Revision](examples/social-after.md) · [Execution transcript](docs/demo-run.json)
+
+## Quick start
+
+Install with the [skills CLI](https://github.com/vercel-labs/skills) and select your agent when prompted.
+
+```sh
+npx skills add hussi9/fix-ai-writing-slop
+```
+
+Open a draft in your agent and ask:
+
+> Use fix-ai-writing-slop to edit my draft. Preserve my voice and show what you changed.
+
+For a review of the draft before making changes, ask the agent to audit it first.
+
+## What the skill checks
+
+The skill combines an editorial workflow with two local Python tools.
 
 - **Vocabulary profile** — counts all 379 stylistic word forms selected for 2024 in [Kobak et al.'s study of more than 15 million biomedical abstracts](https://doi.org/10.1126/sciadv.adt3813). Reports occurrences, distinct forms, rates per 1,000 prose words and approximate sentence-length variation.
 - **Prose checker** — locates repeated sentence openings, repeated phrases, near-duplicate sentences, stock wording and accidental text artifacts, with line and column locations.
@@ -13,7 +33,7 @@ The skill combines a compact editorial workflow with two local Python tools.
 
 The measurements are editorial signals. They apply to English prose and cannot establish who wrote a document. The editing workflow can also be used in other languages with appropriate language-specific judgment.
 
-## Install
+## Manual installation
 
 Clone the repository into your agent's skills directory. Keep the full folder so the references and local scripts are available.
 
@@ -28,8 +48,6 @@ For Claude Code:
 ```sh
 git clone https://github.com/hussi9/fix-ai-writing-slop.git ~/.claude/skills/fix-ai-writing-slop
 ```
-
-Ask your assistant to use **fix-ai-writing-slop** on a draft. For example, “Audit this article, preserve my voice, and show the repeated passages before editing.”
 
 ## Run the local tools
 
@@ -92,6 +110,8 @@ See the [editorial and research guide](references/editorial-patterns.md) for the
 ```sh
 python3 -B -m unittest discover -s scripts -v
 ```
+
+To regenerate the demo animation using the recorded run, install Pillow and run `python3 -B docs/make_demo.py`.
 
 ## License and credits
 
