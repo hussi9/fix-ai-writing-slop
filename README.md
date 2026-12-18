@@ -1,9 +1,9 @@
-# Avoid AI Writing Research
+# Avoid AI Writing
 
 [![MIT License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
-[![Checks](https://github.com/hussi9/avoid-ai-writing-research/actions/workflows/checks.yml/badge.svg)](https://github.com/hussi9/avoid-ai-writing-research/actions/workflows/checks.yml)
+[![Checks](https://github.com/hussi9/avoid-ai-writing/actions/workflows/checks.yml/badge.svg)](https://github.com/hussi9/avoid-ai-writing/actions/workflows/checks.yml)
 
-Research-informed editing for AI agents. Make prose clearer, keep the author's voice, and use explainable language measurements to find passages that deserve attention.
+An independently maintained, research-informed editing skill for AI agents. Make prose clearer, keep the author's voice, and use explainable language measurements to find passages that deserve attention.
 
 The skill combines a compact editorial workflow with two local Python tools.
 
@@ -20,16 +20,16 @@ Clone the repository into your agent's skills directory. Keep the full folder so
 For Codex and skills-compatible agents:
 
 ```sh
-git clone https://github.com/hussi9/avoid-ai-writing-research.git ~/.agents/skills/avoid-ai-writing-research
+git clone https://github.com/hussi9/avoid-ai-writing.git ~/.agents/skills/avoid-ai-writing
 ```
 
 For Claude Code:
 
 ```sh
-git clone https://github.com/hussi9/avoid-ai-writing-research.git ~/.claude/skills/avoid-ai-writing-research
+git clone https://github.com/hussi9/avoid-ai-writing.git ~/.claude/skills/avoid-ai-writing
 ```
 
-Ask your assistant to use **avoid-ai-writing-research** on a draft. For example, “Audit this article, preserve my voice, and show the repeated passages before editing.”
+Ask your assistant to use **avoid-ai-writing** on a draft. For example, “Audit this article, preserve my voice, and show the repeated passages before editing.”
 
 ## Run the local tools
 
