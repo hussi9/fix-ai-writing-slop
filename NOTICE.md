@@ -1,0 +1,7 @@
+# Credits and third-party notices
+
+Avoid AI Writing Research was developed from an existing local adaptation of [Avoid AI Writing](https://github.com/conorbronsdon/avoid-ai-writing) by Conor Bronsdon. The original project's MIT notice is preserved in [LICENSES/conorbronsdon-avoid-ai-writing.txt](LICENSES/conorbronsdon-avoid-ai-writing.txt). This release has its own repository name and maintainer.
+
+The vocabulary table is derived from the open research data accompanying Dmitry Kobak, Rita González-Márquez, Emőke-Ágnes Horvát and Jan Lause (2025), [Delving into LLM-assisted writing in biomedical publications through excess vocabulary](https://doi.org/10.1126/sciadv.adt3813). The upstream code and dataset are [published under MIT](https://github.com/berenslab/llm-excess-vocab). The original copyright notice, data hashes, source commit and selection method appear in [references/research-vocabulary.tsv](references/research-vocabulary.tsv).
+
+Other open-source inspirations and research publications are credited in [references/editorial-patterns.md](references/editorial-patterns.md). The project does not package their detectors or runtime dependencies.
