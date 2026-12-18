@@ -14,7 +14,7 @@ from urllib.parse import unquote, urlsplit
 from urllib.request import HTTPRedirectHandler, ProxyHandler, Request, build_opener
 
 ROOT = Path(__file__).resolve().parents[1]
-STATIC = ROOT / "app" / "static"
+STATIC = ROOT / "app" / "ui" / "dist"
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from prose_check import LEAKAGE, SENTENCE_END, STYLE_PATTERNS, audit, prose_lines, style_audit
@@ -433,6 +433,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--port", type=int, default=8765, help="Local server port (default: 8765)")
     args = parser.parse_args()
+    if not (STATIC / "index.html").is_file():
+        parser.exit(2, "Build the editor first: npm --prefix app/ui ci && npm --prefix app/ui run build\n")
     with ThreadingHTTPServer(("127.0.0.1", args.port), Handler) as server:
         print(f"Writing editor running at http://127.0.0.1:{server.server_address[1]}", flush=True)
         try:

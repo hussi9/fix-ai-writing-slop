@@ -4,7 +4,7 @@ description: Research-informed review and fix modes for reader-facing writing, i
 license: MIT
 metadata:
   author: hussi9
-  version: "1.1.0"
+  version: "1.2.0"
   repository: https://github.com/hussi9/fix-ai-writing-slop
   upstream: https://github.com/conorbronsdon/avoid-ai-writing
 ---

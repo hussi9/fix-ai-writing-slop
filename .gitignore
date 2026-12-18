@@ -1,3 +1,7 @@
 __pycache__/
 *.py[cod]
 .DS_Store
+/app/ui/node_modules/
+/app/ui/dist/
+/app/ui/playwright-report/
+/app/ui/test-results/
