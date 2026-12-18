@@ -1,6 +1,6 @@
 # Credits and third-party notices
 
-This edition of Avoid AI Writing was developed from an existing local adaptation of [Avoid AI Writing](https://github.com/conorbronsdon/avoid-ai-writing) by Conor Bronsdon. The original project's MIT notice is preserved in [LICENSES/conorbronsdon-avoid-ai-writing.txt](LICENSES/conorbronsdon-avoid-ai-writing.txt). This separately maintained edition is published by hussi9.
+ProseSift was developed from an existing local adaptation of [Avoid AI Writing](https://github.com/conorbronsdon/avoid-ai-writing) by Conor Bronsdon. The original project's MIT notice is preserved in [LICENSES/conorbronsdon-avoid-ai-writing.txt](LICENSES/conorbronsdon-avoid-ai-writing.txt). This separately maintained edition is published by hussi9.
 
 The vocabulary table is derived from the open research data accompanying Dmitry Kobak, Rita González-Márquez, Emőke-Ágnes Horvát and Jan Lause (2025), [Delving into LLM-assisted writing in biomedical publications through excess vocabulary](https://doi.org/10.1126/sciadv.adt3813). The upstream code and dataset are [published under MIT](https://github.com/berenslab/llm-excess-vocab). The original copyright notice, data hashes, source commit and selection method appear in [references/research-vocabulary.tsv](references/research-vocabulary.tsv).
 

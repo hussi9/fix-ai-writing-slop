@@ -1,15 +1,15 @@
 ---
-name: avoid-ai-writing
+name: prosesift
 description: Research-informed editorial review for reader-facing writing, including articles, social posts, emails, scripts, marketing copy and public documentation. Draft naturally, preserve author voice and source facts, diagnose repetitive, generic or AI-sounding prose, improve structure and readability, and check final publication text for artifacts.
 license: MIT
 metadata:
   author: hussi9
-  version: "1.0.1"
-  repository: https://github.com/hussi9/avoid-ai-writing
+  version: "1.0.2"
+  repository: https://github.com/hussi9/prosesift
   upstream: https://github.com/conorbronsdon/avoid-ai-writing
 ---
 
-# Avoid AI Writing
+# ProseSift
 
 Use this skill when asked to draft, edit or audit reader-facing writing, or when a project has adopted it as part of its publication review. Apply it while drafting and review each finished piece, including captions, repurposed content and batch variants. Repeat the review after material changes to the publication version.
 
