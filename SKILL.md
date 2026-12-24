@@ -50,7 +50,7 @@ Read the entire piece as its intended audience. Make the smallest effective edit
 - Review patterns in context. Common words, adverbs, punctuation, sentence fragments and rhetoric can be appropriate. Never fabricate personal details, opinions, testing, anecdotes, emotion or errors to imitate human writing.
 - Apply the user's language, register and house style. Preserve meaningful punctuation, native-language typography, quotations, accessibility and attribution. For non-English prose, diagnose patterns using the conventions of that language.
 
-For longer, difficult, high-volume or persistently generic writing, use the targeted examples and checks in [editorial-patterns.md](references/editorial-patterns.md). It contains structural diagnosis, voice calibration, English style signals, multilingual guidance, tool options and upstream sources.
+For longer, difficult, high-volume or persistently generic writing, use the targeted examples and checks in [editorial-patterns.md](references/editorial-patterns.md). It contains structural diagnosis, voice calibration, English style signals, multilingual guidance, tool options and upstream sources. Where a channel-specific skill is installed, such as one for LinkedIn, it can supplement this review for that channel.
 
 ## 4. Check the final text mechanically
 
